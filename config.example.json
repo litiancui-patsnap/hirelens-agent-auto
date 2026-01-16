@@ -1,0 +1,11 @@
+{
+  "bossUrl": "https://www.zhipin.com/web/geek/recommend",
+  "maxCount": 20,
+  "rule": {
+    "name": "前端开发工程师",
+    "keywords": ["React", "Vue", "TypeScript", "JavaScript", "前端"],
+    "minYears": 3,
+    "minEdu": "本科",
+    "city": "北京"
+  }
+}

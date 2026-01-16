@@ -1,0 +1,20 @@
+{
+  "name": "hirelens-agent-auto",
+  "version": "1.0.0",
+  "description": "开箱即用的 Boss 直聘自动筛选 Agent",
+  "type": "module",
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.5.3"
+  }
+}
